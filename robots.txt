@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pinedahoracio.github.io/Portfolio-hache/sitemap.xml
